@@ -23,7 +23,7 @@
 <tr>
 <td>
 <div class="infoBox" id="tests">
-<div class="counter">11</div>
+<div class="counter">2</div>
 <p>tests</p>
 </div>
 </td>
@@ -41,7 +41,7 @@
 </td>
 <td>
 <div class="infoBox" id="duration">
-<div class="counter">0.744s</div>
+<div class="counter">0.288s</div>
 <p>duration</p>
 </div>
 </td>
@@ -76,63 +76,21 @@
 <thead>
 <tr>
 <th>Test</th>
+<th>Method name</th>
 <th>Duration</th>
 <th>Result</th>
 </tr>
 </thead>
 <tr>
-<td class="success">createProjekt_returns201()</td>
-<td class="success">0.087s</td>
+<td class="success">Powinien zwrócić projekt o wskazanym identyfikatorze</td>
+<td class="success">getProjekt_whenValidId_returnsProjekt()</td>
+<td class="success">0.018s</td>
 <td class="success">passed</td>
 </tr>
 <tr>
-<td class="success">createProjekt_withInvalidData_returns400()</td>
-<td class="success">0.062s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">deleteProjekt_whenExists_returns200()</td>
-<td class="success">0.057s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">deleteProjekt_whenNotExists_returns404()</td>
-<td class="success">0.055s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">getProjekt_whenExists_returns200()</td>
-<td class="success">0.061s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">getProjekt_whenNotExists_returns404()</td>
-<td class="success">0.055s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">getProjekty_withNazwa_returns200()</td>
-<td class="success">0.059s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">getProjekty_withPagination_returns200()</td>
-<td class="success">0.195s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">requestWithoutAuth_returns401()</td>
-<td class="success">0.002s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">updateProjekt_whenExists_returns200()</td>
-<td class="success">0.055s</td>
-<td class="success">passed</td>
-</tr>
-<tr>
-<td class="success">updateProjekt_whenNotExists_returns404()</td>
-<td class="success">0.056s</td>
+<td class="success">Powinien zwrócić stronę z projektami</td>
+<td class="success">getProjekty_whenAvailable_returnsPagedContent()</td>
+<td class="success">0.270s</td>
 <td class="success">passed</td>
 </tr>
 </table>
@@ -140,8 +98,8 @@
 <div id="tab1" class="tab">
 <h2>Standard output</h2>
 <span class="code">
-<pre>19:51:24.007 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.project.controller.ProjektRestControllerTest]: ProjektRestControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-19:51:24.052 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.project.ProjectRestApiApplication for test class com.project.controller.ProjektRestControllerTest
+<pre>21:02:57.613 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.project.controller.ProjektRestControllerTest]: ProjektRestControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:02:57.908 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.project.ProjectRestApiApplication for test class com.project.controller.ProjektRestControllerTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -152,73 +110,31 @@
 
  :: Spring Boot ::                (v3.4.4)
 
-2026-06-21 19:51:24.198 [Test worker] INFO  c.p.c.ProjektRestControllerTest - Starting ProjektRestControllerTest using Java 21.0.11 with PID 98969 (started by dalke in /Users/dalke/Workspace/University/Java/project-rest-api)
-2026-06-21 19:51:24.198 [Test worker] DEBUG c.p.c.ProjektRestControllerTest - Running with Spring Boot v3.4.4, Spring v6.2.5
-2026-06-21 19:51:24.199 [Test worker] INFO  c.p.c.ProjektRestControllerTest - No active profile set, falling back to 1 default profile: &quot;default&quot;
-2026-06-21 19:51:24.845 [Test worker] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
-2026-06-21 19:51:24.947 [Test worker] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, BasicAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
-2026-06-21 19:51:25.017 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
-2026-06-21 19:51:25.018 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
-2026-06-21 19:51:25.018 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
-2026-06-21 19:51:25.029 [Test worker] INFO  c.p.c.ProjektRestControllerTest - Started ProjektRestControllerTest in 0.955 seconds (process running for 1.277)
-2026-06-21 19:51:25.053 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty
-2026-06-21 19:51:25.170 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.170 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.171 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/projekty
-2026-06-21 19:51:25.179 [Test worker] INFO  c.p.controller.ProjektRestController - GET /api/projekty, page: 0, size: 10, nazwa: null
-2026-06-21 19:51:25.191 [Test worker] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+2026-06-26 21:02:58.654 [Test worker] INFO  c.p.c.ProjektRestControllerTest - Starting ProjektRestControllerTest using Java 21.0.11 with PID 35288 (started by Rexio in G:\Zpo\ZPO_LAB4)
+2026-06-26 21:02:58.655 [Test worker] DEBUG c.p.c.ProjektRestControllerTest - Running with Spring Boot v3.4.4, Spring v6.2.5
+2026-06-26 21:02:58.656 [Test worker] INFO  c.p.c.ProjektRestControllerTest - No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-06-26 21:03:01.212 [Test worker] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-26 21:03:01.382 [Test worker] DEBUG o.s.s.web.DefaultSecurityFilterChain - Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, UsernamePasswordAuthenticationFilter, DefaultResourcesFilter, DefaultLoginPageGeneratingFilter, DefaultLogoutPageGeneratingFilter, BasicAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-06-26 21:03:01.474 [Test worker] INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-06-26 21:03:01.475 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-06-26 21:03:01.477 [Test worker] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-06-26 21:03:01.515 [Test worker] INFO  c.p.c.ProjektRestControllerTest - Started ProjektRestControllerTest in 3.493 seconds (process running for 5.066)
+2026-06-26 21:03:01.584 [Test worker] DEBUG o.s.s.w.c.HttpSessionSecurityContextRepository - Created HttpSession as SecurityContext is non-default
+2026-06-26 21:03:01.584 [Test worker] DEBUG o.s.s.w.c.HttpSessionSecurityContextRepository - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@3291d9c2]
+2026-06-26 21:03:01.605 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty
+2026-06-26 21:03:01.618 [Test worker] DEBUG o.s.s.w.c.HttpSessionSecurityContextRepository - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-06-26 21:03:01.619 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/projekty
+2026-06-26 21:03:01.650 [Test worker] INFO  c.p.controller.ProjektRestController - GET /api/projekty, page: 0, size: 20, nazwa: null
+2026-06-26 21:03:01.705 [Test worker] WARN  o.s.d.w.c.SpringDataJacksonConfiguration$PageModule$WarningLoggingModifier - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
 	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
 	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
 
-2026-06-21 19:51:25.230 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty/1
-2026-06-21 19:51:25.284 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.284 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.284 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/projekty/1
-2026-06-21 19:51:25.285 [Test worker] INFO  c.p.controller.ProjektRestController - GET /api/projekty/1
-2026-06-21 19:51:25.292 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/projekty
-2026-06-21 19:51:25.345 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.345 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.346 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/projekty
-2026-06-21 19:51:25.374 [Test worker] INFO  c.p.controller.ProjektRestController - POST /api/projekty - tworzenie projektu: Nowy projekt
-2026-06-21 19:51:25.378 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty
-2026-06-21 19:51:25.378 [Test worker] DEBUG o.s.s.w.a.AnonymousAuthenticationFilter - Set SecurityContextHolder to anonymous SecurityContext
-2026-06-21 19:51:25.378 [Test worker] DEBUG o.s.s.w.a.DelegatingAuthenticationEntryPoint - Trying to match using RequestHeaderRequestMatcher [expectedHeaderName=X-Requested-With, expectedHeaderValue=XMLHttpRequest]
-2026-06-21 19:51:25.379 [Test worker] DEBUG o.s.s.w.a.DelegatingAuthenticationEntryPoint - No match found. Using default entry point org.springframework.security.web.authentication.www.BasicAuthenticationEntryPoint@5ffdd510
-2026-06-21 19:51:25.381 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing POST /api/projekty
-2026-06-21 19:51:25.435 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.435 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.435 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured POST /api/projekty
-2026-06-21 19:51:25.440 [Test worker] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity&lt;com.project.model.Projekt&gt; com.project.controller.ProjektRestController.createProjekt(com.project.model.Projekt) with 2 errors: [Field error in object 'projekt' on field 'nazwa': rejected value []; codes [Size.projekt.nazwa,Size.nazwa,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [projekt.nazwa,nazwa]; arguments []; default message [nazwa],100,2]; default message [Nazwa projektu musi mieć od 2 do 100 znaków]] [Field error in object 'projekt' on field 'nazwa': rejected value []; codes [NotBlank.projekt.nazwa,NotBlank.nazwa,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [projekt.nazwa,nazwa]; arguments []; default message [nazwa]]; default message [Nazwa projektu jest wymagana]] ]
-2026-06-21 19:51:25.443 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing DELETE /api/projekty/1
-2026-06-21 19:51:25.496 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.496 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.496 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured DELETE /api/projekty/1
-2026-06-21 19:51:25.497 [Test worker] INFO  c.p.controller.ProjektRestController - DELETE /api/projekty/1
-2026-06-21 19:51:25.500 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty
-2026-06-21 19:51:25.553 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.553 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.553 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/projekty
-2026-06-21 19:51:25.555 [Test worker] INFO  c.p.controller.ProjektRestController - GET /api/projekty, page: 0, size: 20, nazwa: znajdz
-2026-06-21 19:51:25.559 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty/999
-2026-06-21 19:51:25.611 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.611 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.611 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/projekty/999
-2026-06-21 19:51:25.611 [Test worker] INFO  c.p.controller.ProjektRestController - GET /api/projekty/999
-2026-06-21 19:51:25.614 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing DELETE /api/projekty/999
-2026-06-21 19:51:25.667 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.667 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.667 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured DELETE /api/projekty/999
-2026-06-21 19:51:25.668 [Test worker] INFO  c.p.controller.ProjektRestController - DELETE /api/projekty/999
-2026-06-21 19:51:25.670 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing PUT /api/projekty/999
-2026-06-21 19:51:25.724 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.724 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.724 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured PUT /api/projekty/999
-2026-06-21 19:51:25.725 [Test worker] INFO  c.p.controller.ProjektRestController - PUT /api/projekty/999
-2026-06-21 19:51:25.727 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing PUT /api/projekty/1
-2026-06-21 19:51:25.779 [Test worker] DEBUG o.s.s.a.d.DaoAuthenticationProvider - Authenticated user
-2026-06-21 19:51:25.779 [Test worker] DEBUG o.s.s.w.a.w.BasicAuthenticationFilter - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=127.0.0.1, SessionId=null], Granted Authorities=[]]
-2026-06-21 19:51:25.779 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured PUT /api/projekty/1
-2026-06-21 19:51:25.780 [Test worker] INFO  c.p.controller.ProjektRestController - PUT /api/projekty/1
+2026-06-26 21:03:01.803 [Test worker] DEBUG o.s.s.w.c.HttpSessionSecurityContextRepository - Created HttpSession as SecurityContext is non-default
+2026-06-26 21:03:01.803 [Test worker] DEBUG o.s.s.w.c.HttpSessionSecurityContextRepository - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@c6bf8d9]
+2026-06-26 21:03:01.804 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Securing GET /api/projekty/1
+2026-06-26 21:03:01.805 [Test worker] DEBUG o.s.s.w.c.HttpSessionSecurityContextRepository - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=admin, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-06-26 21:03:01.805 [Test worker] DEBUG o.s.security.web.FilterChainProxy - Secured GET /api/projekty/1
+2026-06-26 21:03:01.807 [Test worker] INFO  c.p.controller.ProjektRestController - GET /api/projekty/1
 </pre>
 </span>
 </div>
@@ -226,7 +142,7 @@
 <h2>Standard error</h2>
 <span class="code">
 <pre>Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
-WARNING: A Java agent has been loaded dynamically (/Users/dalke/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.15.11/a38b16385e867f59a641330f0362ebe742788ed8/byte-buddy-agent-1.15.11.jar)
+WARNING: A Java agent has been loaded dynamically (C:\Users\Rexio\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.15.11\a38b16385e867f59a641330f0362ebe742788ed8\byte-buddy-agent-1.15.11.jar)
 WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
 WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
 WARNING: Dynamic loading of agents will be disallowed by default in a future release
@@ -241,7 +157,7 @@ WARNING: Dynamic loading of agents will be disallowed by default in a future rel
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="http://www.gradle.org">Gradle 8.12</a> at Jun 21, 2026, 7:51:27 PM</p>
+<a href="http://www.gradle.org">Gradle 8.12</a> at 26 cze 2026, 21:03:01</p>
 </div>
 </div>
 </body>
